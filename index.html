@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator">
+    <h1>Calculator</h1>
+
+    <label for="num1">First number</label>
+    <input type="text" id="num1" class="active-field" inputmode="none" autocomplete="off" placeholder="Enter a number">
+
+    <label>Operator</label>
+    <div class="operators">
+      <button class="op-btn selected" data-op="+">+</button>
+      <button class="op-btn" data-op="-">−</button>
+      <button class="op-btn" data-op="*">×</button>
+      <button class="op-btn" data-op="/">÷</button>
+    </div>
+
+    <label for="num2">Second number</label>
+    <input type="text" id="num2" inputmode="none" autocomplete="off" placeholder="Enter a number">
+
+    <label>Number pad</label>
+    <div class="numpad" id="numpad">
+      <button class="pad-btn" data-key="7">7</button>
+      <button class="pad-btn" data-key="8">8</button>
+      <button class="pad-btn" data-key="9">9</button>
+      <button class="pad-btn" data-key="4">4</button>
+      <button class="pad-btn" data-key="5">5</button>
+      <button class="pad-btn" data-key="6">6</button>
+      <button class="pad-btn" data-key="1">1</button>
+      <button class="pad-btn" data-key="2">2</button>
+      <button class="pad-btn" data-key="3">3</button>
+      <button class="pad-btn" data-key=".">.</button>
+      <button class="pad-btn" data-key="0">0</button>
+      <button class="pad-btn" data-key="back">⌫</button>
+    </div>
+
+    <button class="calc-btn" id="calcBtn">Calculate</button>
+
+    <div class="result" id="result">Your answer will show here</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
